@@ -34,7 +34,6 @@
 <img src="https://img.shields.io/badge/PowerBI-yellow?style=for-the-badge&logo=powerbi">
 <img src="https://img.shields.io/badge/Tableau-orange?style=for-the-badge&logo=tableau">
 <img src="https://img.shields.io/badge/Excel-green?style=for-the-badge&logo=microsoft-excel">
-<img src="https://img.shields.io/badge/AWS-black?style=for-the-badge&logo=amazonaws">
 </p>
 
 ---
